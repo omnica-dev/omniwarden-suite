@@ -1,5 +1,7 @@
 # OmniWarden Suite
 
+![Preview](docs/preview.svg)
+
 > Part of **Omnica** by Alonza Searer — *omni: we can build anything.*
 > Department: **OmniSafe x OmniAI** · Status: **Prototype** · Visibility: **public**
 
