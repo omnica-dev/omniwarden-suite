@@ -1,0 +1,9 @@
+services:
+  omniwarden:
+    build: .
+    ports: ["127.0.0.1:8765:8765"]
+    environment:
+      OMNIWARDEN_REQUIRE_AUTH: "${OMNIWARDEN_REQUIRE_AUTH:-0}"
+    volumes: ["omniwarden-data:/data"]
+    restart: unless-stopped
+volumes: {omniwarden-data: {}}
